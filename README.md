@@ -71,6 +71,8 @@ olist-sql-analytics/
 3. Export `kpi_01` to `kpi_07` to `outputs/kpis/`.
 4. Read `outputs/executive_summary.md` for the full recommendations.
 
-## Data Source
+Data Source
 
-Olist Brazilian E-Commerce Public Dataset (Kaggle). Check the dataset license before redistributing the raw files; this repo contains only scripts and results.
+Olist Brazilian E-Commerce Public Dataset on Kaggle: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+The raw data is not included in this repo. Download it from Kaggle and load the 9 tables into PostgreSQL.
