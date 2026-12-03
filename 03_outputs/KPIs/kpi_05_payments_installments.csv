@@ -1,0 +1,8 @@
+"payment_type","installment_tier","orders_count","avg_order_value","cancel_or_unavailable_pct"
+"credit_card","2-6 Installments",38809,154.14,1.09
+"credit_card","1 Installment (Upfront)",24006,100.04,1.17
+"boleto","Non-Installment / Single",19784,143.66,1.24
+"credit_card","7-12 Installments",11975,331.87,1.27
+"voucher","Non-Installment / Single",3151,111.63,3.62
+"debit_card","Non-Installment / Single",1527,140.87,0.85
+"credit_card","13+ Installments",185,413.76,1.08
