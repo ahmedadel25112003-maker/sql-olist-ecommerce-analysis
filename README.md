@@ -18,19 +18,20 @@ The project goes from raw tables to business recommendations across **7 strategi
 ## Visual Highlights
 
 ### Data model
-![ERD](outputs/screenshots/01_erd.png)
+![ERD](03_outputs/Images/01_erd.png)
 The 9 source tables and their relationships.
 
 ### Late delivery vs review score
-![Late delivery vs review score](outputs/screenshots/02_delivery_vs_reviews.png)
+![Late delivery vs review score](03_outputs/Images/02_delivery_vs_reviews.png)
 Reviews collapse once an order is more than 7 days late.
 
 ### Seller risk segmentation
-![Seller segments](outputs/screenshots/03_seller_segments.png)
+![Seller segments](03_outputs/Images/03_seller_segments.png)
+High-risk sellers average 14.51% late deliveries and a 3.68 review score.
 
 ### Monthly growth and seasonality
-![Monthly trend](outputs/screenshots/04_monthly_trend.png)
-
+![Monthly trend](03_outputs/Images/04_monthly_trend.png)
+November 2017 peaked at 7,544 orders with 14.31% late deliveries.
 ## The 7 Business Axes
 
 1. **Customer Retention & First-Order Experience:** repeat purchase rate, and how first-order delay and review score differ between one-time and repeat buyers.
@@ -75,4 +76,3 @@ Data Source
 
 Olist Brazilian E-Commerce Public Dataset on Kaggle: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
-The raw data is not included in this repo. Download it from Kaggle and load the 9 tables into PostgreSQL.
